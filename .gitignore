@@ -1,41 +1,35 @@
+# ---- Gradle/Build ----
 HELP.md
 .gradle
-build/
+/build/
+/target/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-### STS ###
+# ---- IDE ----
+*.iml
+.idea/
+.vscode/
 .apt_generated
 .classpath
 .factorypath
 .project
-.settings
+.settings/
 .springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-out/
-!**/src/main/**/out/
-!**/src/test/**/out/
+# ---- OS ----
+.DS_Store
+Thumbs.db
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# ---- Logs ----
+logs/
+*.log
 
-### VS Code ###
-.vscode/
-
-### Environment / Secrets ###
-application-secret.yml
+# ---- Local secrets (ignored) ----
 .env
+*.local.yml
+src/main/resources/application-local.yml
+
+# ---- Keep tracked ----
+# DO NOT ignore src/main/resources/application.yml
